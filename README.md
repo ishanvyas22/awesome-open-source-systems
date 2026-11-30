@@ -73,6 +73,7 @@
 - [Akaunting](https://github.com/akaunting/akaunting) - Akaunting is a free, open source and online accounting software designed for small businesses and freelancers. It is built with modern technologies such as Laravel, VueJS, Bootstrap 4, RESTful API etc.
 - [Crater](https://github.com/bytefury/crater) - Crater is an open-source web & mobile app that helps you track expenses, payments & create professional invoices & estimates.
 - [Firefly III](https://github.com/firefly-iii/firefly-iii) - "Firefly III" is a (self-hosted) manager for your personal finances. It can help you keep track of your expenses and income, so you can spend less and save more.
+- [form4562-macrs-depreciation-cli](https://github.com/hanzili/form4562-macrs-depreciation-cli) - Zero-dependency offline Node.js CLI and ESM library for IRS Form 4562 MACRS depreciation tables, 40% Mid-Quarter tests, Section 179, Bonus depreciation, ASC 740 DTL, and balanced QBO/Xero/NetSuite journal entries.
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) - Invoices, Expenses and Tasks built with Laravel and Flutter.
 
 ## Analytics
