@@ -360,6 +360,8 @@
 - [Tolgee](https://github.com/tolgee/tolgee-platform) - Developer & translator friendly web-based localization platform enabling users to translate directly in the app they develop.
 - [Wallabag](https://github.com/wallabag/wallabag) - It is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys.
 ## Version Control
 
 - [Diffusion](https://www.phacility.com/phabricator/diffusion/) - Code Browsing and Repository Hosting.
