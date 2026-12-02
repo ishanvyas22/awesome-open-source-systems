@@ -360,6 +360,8 @@
 - [Tolgee](https://github.com/tolgee/tolgee-platform) - Developer & translator friendly web-based localization platform enabling users to translate directly in the app they develop.
 - [Wallabag](https://github.com/wallabag/wallabag) - It is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Local short-video structure analysis and editable VFML project exports through CLI and MCP.
 ## Version Control
 
 - [Diffusion](https://www.phacility.com/phabricator/diffusion/) - Code Browsing and Repository Hosting.
