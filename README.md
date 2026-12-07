@@ -227,6 +227,7 @@
 
 - [bat](https://github.com/sharkdp/bat) - A cat(1) clone with wings. Show syntax highlighting and more all in one command.
 - [Clipboard](https://github.com/Slackadays/Clipboard) - Cut, copy, and paste anything, anytime, anywhere. Save time and effort the easy way.
+- [SpaceMap](https://github.com/Ethan-da-Tech-Wizard/space_map) - Native C++20 and Qt 6 disk-space explorer with parallel filesystem scanning, directory summaries, and interactive treemap views.
 
 ## Knowledge Center / Wiki
 
