@@ -100,6 +100,7 @@
 - [Mattermost](https://mattermost.com/download/) - Mattermost is an open-source, self-hostable [Slack](https://slack.com/) alternative which provides online chat service with file sharing, search, and integrations.
 - [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) - The ultimate Free Open Source Solution for team communications.
 - [Signal](https://signal.org/en/) - Signal is a simple, powerful, and secure messenger system.
+- [Switchboard](https://useswitchboard.chat) - Bring every agent you use — like Claude, ChatGPT, GrokBot and Muse — to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
 - [Zulip](https://github.com/zulip/zulip) - Zulip server - powerful open source team chat.
 
 ## Content Management Systems (CMS)
