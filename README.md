@@ -308,6 +308,7 @@
 - [BunkerWeb](https://github.com/bunkerity/bunkerweb) - BunkerWeb is a next-generation and open-source Web Application Firewall (WAF). It is a full-featured web server (based on NGINX under the hood) to protect web services to make them "secure by default".
 - [amnezia](https://amnezia.org/en) - Amnezia is an open-source VPN client, with a key feature that enables you to deploy your own VPN server on your server.
 - [tirreno](https://github.com/TirrenoTechnologies/tirreno) - [tirreno](https://www.tirreno.com/) is an open-source cyberfraud protection platform.
+- [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - MIT-licensed offline Python 3.10+ CLI and zero-egress stdio MCP server for symlink-safe SHA-256/Ed25519 release manifest verification, exact-decimal .NET vs SQL Server rounding tie-outs, and multiset duplicate-row reconciliation.
 
 ## Social Network
 
