@@ -101,6 +101,7 @@
 - [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) - The ultimate Free Open Source Solution for team communications.
 - [Signal](https://signal.org/en/) - Signal is a simple, powerful, and secure messenger system.
 - [Zulip](https://github.com/zulip/zulip) - Zulip server - powerful open source team chat.
+- [yoio](https://github.com/bitchballout/yoio-bot) - Brazilian open source (MIT) Android chatbot with no AI or language model; its rule-based YIO-3 engine learns words and phrases from conversation. Website: https://yoio.is-a.bot
 
 ## Content Management Systems (CMS)
 
