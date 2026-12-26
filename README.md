@@ -95,6 +95,7 @@
 
 ## Chat and Message Platforms
 
+- [Alook](https://alook.ai/discord-alternative) - Open-source (Apache-2.0) multiplayer team and community chat platform ($0 per human seat, macOS/Windows/Linux/mobile/web) that works standalone with zero AI required and optionally connects local coding agents into shared channels ([GitHub](https://github.com/alookai/alook)).
 - [Discord](https://discord.com/download) - Freeware instant messaging and VoIP application and digital distribution platform designed for creating communities ranging from gamers to education and businesses.
 - [Matrix](https://matrix.org/) - Matrix is an open source project that publishes the Matrix open standard for secure, decentralised, real-time communication, and its Apache licensed reference implementations.
 - [Mattermost](https://mattermost.com/download/) - Mattermost is an open-source, self-hostable [Slack](https://slack.com/) alternative which provides online chat service with file sharing, search, and integrations.
