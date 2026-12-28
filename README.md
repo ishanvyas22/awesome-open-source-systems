@@ -25,6 +25,7 @@
 ## Table of Contents
 
 - [Accounting](#accounting)
+- [AI](#ai)
 - [Analytics](#analytics)
 - [Asset Management](#asset-management)
 - [Backend-as-a-Service](#baas)
@@ -75,6 +76,10 @@
 - [Crater](https://github.com/bytefury/crater) - Crater is an open-source web & mobile app that helps you track expenses, payments & create professional invoices & estimates.
 - [Firefly III](https://github.com/firefly-iii/firefly-iii) - "Firefly III" is a (self-hosted) manager for your personal finances. It can help you keep track of your expenses and income, so you can spend less and save more.
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) - Invoices, Expenses and Tasks built with Laravel and Flutter.
+
+## AI
+
+- [Loom](https://github.com/ClickHouse/loom) - Self-hosted shared memory and knowledge retrieval for AI agents.
 
 ## Analytics
 
@@ -358,7 +363,6 @@
 - [GlobaLeaks](https://github.com/globaleaks/globaleaks-whistleblowing-software) - Free and open-source whistleblowing software enabling anyone to easily set up and maintain a secure reporting platform.
 - [Isso](https://github.com/posativ/isso) - Isso is a lightweight commenting server written in Python and JavaScript. It aims to be a drop-in replacement for Disqus.
 - [Jitsu](https://github.com/jitsucom/jitsu) - Jitsu is an open-source Segment alternative. Fully-scriptable data ingestion engine for modern data teams.
-- [Loom](https://github.com/ClickHouse/loom) - Self-hosted shared memory and knowledge retrieval for AI agents.
 - [Mautic](https://github.com/mautic/mautic) - An Open Source Marketing Automation Software.
 - [Screeenly](https://github.com/stefanzweifel/screeenly) - Screenshot as a Service: Create website screenshots through a simple API.
 - [SellYourSaas](https://github.com/DoliCloud/sellyoursaas) - The all-in-one Open Source project for a 100% automated SaaS company.
