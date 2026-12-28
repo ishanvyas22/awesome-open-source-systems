@@ -25,6 +25,7 @@
 ## Table of Contents
 
 - [Accounting](#accounting)
+- [AI](#ai)
 - [Analytics](#analytics)
 - [Asset Management](#asset-management)
 - [Backend-as-a-Service](#baas)
@@ -75,6 +76,10 @@
 - [Crater](https://github.com/bytefury/crater) - Crater is an open-source web & mobile app that helps you track expenses, payments & create professional invoices & estimates.
 - [Firefly III](https://github.com/firefly-iii/firefly-iii) - "Firefly III" is a (self-hosted) manager for your personal finances. It can help you keep track of your expenses and income, so you can spend less and save more.
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) - Invoices, Expenses and Tasks built with Laravel and Flutter.
+
+## AI
+
+- [Loom](https://github.com/ClickHouse/loom) - Self-hosted shared memory and knowledge retrieval for AI agents.
 
 ## Analytics
 
