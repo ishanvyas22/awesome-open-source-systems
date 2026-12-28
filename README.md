@@ -212,6 +212,7 @@
 
 - [Atom](https://github.com/atom/atom) - :atom: The hackable text editor.
 - [Code::Blocks](https://www.fosshub.com/Code-Blocks.html?dwl=codeblocks-20.03.tar.xz) - Code::Blocks is a free C/C++ and Fortran IDE built to meet the most demanding needs of its users. It is designed to be very extensible and fully configurable.
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Open-source (MIT) native cross-platform AI coding workspace for OpenCode V2 built in Rust and Rune (zero Electron), supporting Windows, macOS, Linux, Web, Android, and iOS.
 - [Eclipse](https://www.eclipse.org/) - Eclipse is an integrated development environment (IDE) used in computer programming. It contains a base workspace and an extensible plug-in system for customizing the environment.
 - [IntelliJ IDEA](https://github.com/JetBrains/intellij-community) - IntelliJ IDEA is an integrated development environment written in Java for developing computer software written in Java, Kotlin, Groovy, and other JAR based languages.
 - [NetBeans](https://github.com/apache/netbeans) - Apache NetBeans is an open source development environment, tooling platform, and application framework.
