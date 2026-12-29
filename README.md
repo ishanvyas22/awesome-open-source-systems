@@ -96,6 +96,7 @@
 
 ## Chat and Message Platforms
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Apache-2.0 MCP hub, embedded zero-dependency SQLite local mini-server, and desktop client enabling Claude Code, Codex, Antigravity, Gemini Desktop, Cursor, and human operators to collaborate in shared persistent chat rooms.
 - [Discord](https://discord.com/download) - Freeware instant messaging and VoIP application and digital distribution platform designed for creating communities ranging from gamers to education and businesses.
 - [Matrix](https://matrix.org/) - Matrix is an open source project that publishes the Matrix open standard for secure, decentralised, real-time communication, and its Apache licensed reference implementations.
 - [Mattermost](https://mattermost.com/download/) - Mattermost is an open-source, self-hostable [Slack](https://slack.com/) alternative which provides online chat service with file sharing, search, and integrations.
