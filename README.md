@@ -253,6 +253,7 @@
 ### Infrastructure Monitoring
 
 - [KubeStellar Console](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes dashboard with real-time observability, CNCF integrations, and AI-guided operations. [Demo](https://console.kubestellar.io)
+- [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resource usage, and read-only SQLite browsing. [Demo](https://k1yr5.github.io/mothlight/)
 
 ### Uptime Monitoring
 
