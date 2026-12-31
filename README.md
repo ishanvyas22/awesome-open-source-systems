@@ -350,6 +350,7 @@
 
 ## Uncategorised
 
+- [Bloodboy](https://github.com/ashugaev/bloodboy-biomarkers-tracker) - Browser app for storing blood test results and charting biomarker trends. Records are stored in IndexedDB, and automatic PDF extraction uses a user-supplied OpenAI key.
 - [BookStack](https://github.com/BookStackApp/BookStack) - A platform to create documentation/wiki content built with PHP & Laravel.
 - [Calendso](https://github.com/calendso/calendso) - The open-source Calendly alternative.
 - [Cryptpad](https://github.com/xwiki-labs/cryptpad) - Collaboration suite, end-to-end encrypted and open-source.
