@@ -318,6 +318,8 @@
 - [Mastodon](https://github.com/tootsuite/mastodon) - Mastodon is a free, open-source social network server based on ActivityPub where users can follow friends and discover new ones.
 - [Pixelfed](https://pixelfed.org/) - A free and ethical photo sharing platform, powered by ActivityPub federation.
 
+- [pH7Builder](https://github.com/pH7Software/pH7-Social-Dating-CMS) - A self-hosted, MIT-licensed PHP platform for dating sites, matchmaking and social communities, with profiles, messaging and moderation.
+
 ## Social Media Management
 
 - [OpenPost](https://github.com/getopenpost/openpost) - A self-hosted social publishing tool for preparing, reviewing, scheduling, and tracking posts across multiple networks.
