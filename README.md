@@ -195,6 +195,7 @@
 
 ## File Sharing / Cloud Storage
 
+- [Clipboard Share](https://www.clipboardapp.org/en/) - Open-source online clipboard that moves text and files between phone and PC in the browser, with no install or sign-up. Files up to 5GB pass through the server and are kept for up to one day ([source](https://github.com/Kangchanghwan/only_ai_project)).
 - [Filestash](https://github.com/mickael-kerjean/filestash) - A Dropbox-like file manager that let you manage your data anywhere it is located: FTP • FTPS • SFTP • WebDAV • Git • S3 • LDAP • Mysql 
 - [Nextcloud](https://github.com/nextcloud/server) - Nextcloud server, a safe home for all your data.
 - [ownCloud](https://github.com/owncloud/core) - [ownCloud](http://owncloud.org/) gives you freedom and control over your own data. A personal cloud which runs on your own server.
