@@ -188,6 +188,7 @@
 - [IDURAR ERP CRM](https://github.com/idurar/idurar-erp-crm) - [idurarapp.com](https://www.idurarapp.com/) is Open Code Source ERP CRM based on Mern-stack (Mongodb , Express.js , React , Node.js)
 - [NexoPOS](https://github.com/Blair2004/NexoPOS) - The base version of NexoPOS, which is a web-Based Point Of Sale (POS) System build with Laravel, TailwindCSS, and Vue.Js.
 - [jshERP](https://github.com/jishenghua/jshERP) - The ERP system is developed by JshERP.
+- [obop](https://github.com/SpaceCorps/obop) - Self-hosted ERP with CRM, sales quotes, invoicing and inventory. Confirming a sales order creates a draft invoice from its line items.
 
 ## Event Management
 
